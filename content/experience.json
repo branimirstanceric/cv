@@ -34,6 +34,13 @@
       "logo": "assets/logo.png",
       "period": "Apr 2016 – Jun 2022",
       "summary": "Member of the team that migrated eKupi's webshops to SAP eCommerce across five markets."
+    },
+    {
+      "role": "",
+      "company": "Personal project",
+      "logo": "assets/personal_logo.png",
+      "period": "",
+      "summary": "Logo for personal projects: the site's own B badge."
     }
   ]
 }
