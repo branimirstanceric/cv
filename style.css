@@ -707,7 +707,8 @@ a.result:hover .result-text strong{ text-decoration: underline; text-underline-o
 .case-row:hover{ background: var(--sunken); }
 .case-row:focus-within{ background: var(--accent-soft); }
 .case-row .case-link::after{ border-radius: 0; }
-.row-logo{ display: flex; align-items: center; min-width: 0; }
+/* Logos of different widths sit centered in the same column, so the list looks even */
+.row-logo{ display: flex; align-items: center; justify-content: center; min-width: 0; }
 /* Wide logos shrink to fit the column instead of being cropped */
 .row-logo .logo-tile{ max-width: 96px; }
 .row-logo .logo-tile img{ height: auto; max-height: 100%; object-fit: contain; }
@@ -735,7 +736,8 @@ a.result:hover .result-text strong{ text-decoration: underline; text-underline-o
     gap: 8px 12px;
     padding: 16px;
   }
-  .row-logo{ grid-column: 1; }
+  /* On phones the logo sits above the title, so it lines up with the text on the left */
+  .row-logo{ grid-column: 1; justify-content: flex-start; }
   .row-main{ grid-column: 1; }
   .row-meta{ grid-column: 1; flex-direction: row; flex-wrap: wrap; gap: 2px 10px; }
   .row-arrow{ grid-column: 2; grid-row: 1 / span 3; }
